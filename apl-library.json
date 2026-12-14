@@ -1,0 +1,20 @@
+{
+  "name": "precis_i18n",
+  "package": "precis-i18n",
+  "version": "1.0.0",
+  "title": "مكتبة precis_i18n للغة APL",
+  "description": "مكتبة precis_i18n للغة APL. كلمات عربية للغة APL تلف حزمة precis_i18n.",
+  "entry": "precis_i18n_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "precis-i18n"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "precis_i18n"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-precis_i18n"
+}
